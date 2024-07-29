@@ -43,3 +43,7 @@ changelog entry.
 ### Fixed
 
 - On macOS, fix crash on macOS 26 by using objc2's `relax-sign-encoding` feature.
+
+### Changed
+
+- On Android, when `keycode` can be represented as character, its textual representation is provided in `KeyEvent::text`.
